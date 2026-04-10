@@ -1,0 +1,37 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+env/
+.venv/
+.env/
+
+# ===========================
+# IDE & OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===========================
+# Project Specific
+# ===========================
+
+# Dataset (user-specific, must be generated locally)
+dataset/
+
+# Trained model weights (too large for GitHub, download separately)
+*.h5
+
+# Academic papers (private/personal)
+Papers/

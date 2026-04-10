@@ -1,0 +1,23 @@
+Number Model — Classification Report
+
+Training   Accuracy : 100.00%
+Validation Accuracy : 100.00%
+Training   Loss     : 0.0001
+Validation Loss     : 0.0006
+
+              precision    recall  f1-score   support
+
+           0     1.0000    1.0000    1.0000        20
+           1     1.0000    1.0000    1.0000        20
+           2     1.0000    1.0000    1.0000        20
+           3     1.0000    1.0000    1.0000        20
+           4     1.0000    1.0000    1.0000        20
+           5     1.0000    1.0000    1.0000        20
+           6     1.0000    1.0000    1.0000        20
+           7     1.0000    1.0000    1.0000        20
+           8     1.0000    1.0000    1.0000        20
+           9     1.0000    1.0000    1.0000        20
+
+    accuracy                         1.0000       200
+   macro avg     1.0000    1.0000    1.0000       200
+weighted avg     1.0000    1.0000    1.0000       200

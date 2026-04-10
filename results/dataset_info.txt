@@ -1,0 +1,81 @@
+=======================================================
+  DATASET INFO EXTRACTOR
+=======================================================
+
+=======================================================
+  ALPHABET DATASET
+=======================================================
+
+Class          Images
+----------------------
+A                 100
+B                 100
+C                 100
+D                 100
+E                 100
+F                 100
+G                 100
+H                 100
+I                 100
+J                 100
+K                 100
+L                 100
+M                 100
+N                 100
+O                 100
+P                 100
+Q                 100
+R                 100
+S                 100
+T                 100
+U                 100
+V                 100
+W                 100
+X                 100
+Y                 100
+Z                 100
+----------------------
+TOTAL            2600
+
+Number of classes : 26
+Total images      : 2600
+
+Train/Val split   : 80% / 20%
+Training images   : 2080
+Validation images : 520
+
+Building sample grid for Alphabet...
+Sample grid saved → results/alphabet_sample_grid.png
+
+=======================================================
+  NUMBER DATASET
+=======================================================
+
+Class          Images
+----------------------
+0                 100
+1                 100
+2                 100
+3                 100
+4                 100
+5                 100
+6                 100
+7                 100
+8                 100
+9                 100
+----------------------
+TOTAL            1000
+
+Number of classes : 10
+Total images      : 1000
+
+Train/Val split   : 80% / 20%
+Training images   : 800
+Validation images : 200
+
+Building sample grid for Number...
+Sample grid saved → results/number_sample_grid.png
+
+=======================================================
+Done! Check the results/ folder.
+=======================================================

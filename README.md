@@ -35,7 +35,6 @@ A real-time sign language recognition system powered by **Deep Learning** and **
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/sign-language-detector.git
 cd sign-language-detector
 ```
 
